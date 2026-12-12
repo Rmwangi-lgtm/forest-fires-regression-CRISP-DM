@@ -1,0 +1,7 @@
+Model,Test MSE (log scale),Test R2 (log scale)
+Baseline OLS (Model 1),1.573,0.059
+"OLS (no penalty, Model 3)",1.583,0.053
+Ridge (best alpha),1.601,0.042
+Lasso (best alpha),1.693,-0.013
+Lasso (alpha = 0.05),1.602,0.041
+Always predict the average,1.693,-0.013

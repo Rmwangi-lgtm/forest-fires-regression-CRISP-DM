@@ -1,0 +1,6 @@
+Model,Train R2,Adj R2,Test R2 (log scale),Test MSE (log scale),AIC,BIC
+1. Baseline,0.068,0.018,0.059,1.573,1465.973,1554.328
+2. + temp squared,0.069,0.016,0.074,1.546,1467.733,1560.105
+3. + temp squared + interactions,0.081,0.024,0.053,1.583,1466.204,1566.608
+4. Weather only + temp squared,0.031,0.009,0.081,1.536,1458.035,1498.197
+Always predict the average,0.0,0.0,-0.013,1.693,,
