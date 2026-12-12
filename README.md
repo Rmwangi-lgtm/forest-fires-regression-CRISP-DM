@@ -2,7 +2,7 @@
 
 A data science project that looks at what drives the size of forest fires, and tests how well regression and classification models can predict it. I follow the **CRISP-DM** process from start to finish, and I show the results in two **Tableau** dashboards.
 
-**Tableau dashboards:** [View on Tableau Public](https://public.tableau.com/views/ForestFires_17969083275530/Burnedareadistribution?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+**Tableau dashboards:** [View all dashboards and sheets on Tableau Public](https://public.tableau.com/app/profile/rosemary.wanjiru3281/viz/ForestFires_17969083275530/Understandingthefires)
 
 ## The problem
 
@@ -93,6 +93,8 @@ The dashboards use the files in `tableau_data/`, which the notebook creates in i
 .
 ├── forest_fires_regression_lab.ipynb   # the full analysis (CRISP-DM)
 ├── forestfires.csv                     # the dataset
+├── forestfires.names                   # dataset documentation
+├── forest+fires.zip                    # original download (the notebook can extract the CSV from it)
 ├── tableau_data/                       # CSV files made for Tableau
 │   ├── fires_tableau.csv
 │   ├── model_comparison.csv
